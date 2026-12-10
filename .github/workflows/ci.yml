@@ -25,7 +25,8 @@ jobs:
       - name: Show ls
         run: ls -la
 
-test_api:
+jobs:
+  test_api:
     runs-on: ubuntu-slim
     steps:
       - name: "Test api endpoint"
