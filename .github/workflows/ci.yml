@@ -25,7 +25,6 @@ jobs:
       - name: Show ls
         run: ls -la
 
-jobs:
   test_api:
     runs-on: ubuntu-slim
     steps:
