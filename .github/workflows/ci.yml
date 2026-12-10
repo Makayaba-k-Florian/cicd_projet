@@ -24,3 +24,9 @@ jobs:
       #Step 3 ls
       - name: Show ls
         run: ls -la
+
+test_api:
+    runs-on: ubuntu-slim
+    steps:
+      - name: "Test api endpoint"
+        run: node test.js
