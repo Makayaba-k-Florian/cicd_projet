@@ -12,8 +12,9 @@ on:
 # Jobs
 jobs:
   build:
+    #Environnement de travil
     runs-on: ubuntu-slim
     steps:
       # Step example
-      - name: Example
+      - name: Example_job
         run: echo "My Cy"
