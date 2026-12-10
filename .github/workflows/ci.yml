@@ -11,7 +11,7 @@ on:
 
 # Jobs
 jobs:
-  build:
+  exemple_job:
     #Environnement de travil
     runs-on: ubuntu-slim
     steps:
