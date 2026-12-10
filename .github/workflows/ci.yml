@@ -21,3 +21,6 @@ jobs:
       #Step 2
       - name: Show ip
         run: ip a
+      #Step 3 ls
+      - name: Show ls
+        run: ls -la
