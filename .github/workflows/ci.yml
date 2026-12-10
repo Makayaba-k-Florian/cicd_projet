@@ -15,6 +15,9 @@ jobs:
     #Environnement de travil
     runs-on: ubuntu-slim
     steps:
-      # Step example
+      # Step 1 example
       - name: Example_job
         run: echo "My Cy"
+      #Step 2
+      - name: Show ip
+        run: ip a
