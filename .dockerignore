@@ -1,0 +1,6 @@
+node_modules
+.github
+.env
+.gitignore
+.git
+Dockerfile
