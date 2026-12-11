@@ -33,3 +33,12 @@ jobs:
       #lancer les test
       - name: Test api endpoint
         run: node test.js
+  
+  build_docker_image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verifié la validité du dockerfile
+        run: docker build --check .
+      - name: Build Docker image
+        run: docker build -t api:v1 .
