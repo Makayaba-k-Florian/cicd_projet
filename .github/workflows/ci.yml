@@ -34,7 +34,7 @@ jobs:
       - name: Test api endpoint
         run: node test.js
   
-  build_docker_image:
+  build_docker_image_and_push_to_docker_hub:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -42,3 +42,5 @@ jobs:
         run: docker build --check .
       - name: Build Docker image
         run: docker build -t api:v1 .
+      - name: Pousher l'image sur docker hub
+        run: docker push frone24/api:v1
