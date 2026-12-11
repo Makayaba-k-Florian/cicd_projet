@@ -43,7 +43,7 @@ jobs:
         run: docker build --check .
 
       - name: 2. Build Docker image
-        run: docker build -t api:v1 .
+        run: docker build -t frone24/api:v1 .
 
 
       - name: 3. seconnecter a dockerhub
@@ -54,4 +54,4 @@ jobs:
 
 
       - name: 4. Pousher l'image sur docker hub
-        run: docker push api:v1
+        run: docker push frone24/api:v1
